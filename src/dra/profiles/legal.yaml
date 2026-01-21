@@ -1,3 +1,21 @@
 name: legal
 version: "0.1"
 description: "Legal review profile placeholder."
+risk_taxonomy:
+  - Ambiguity
+  - Liability
+  - Termination
+  - Confidentiality
+  - IP
+  - Payment
+  - Jurisdiction
+  - Compliance
+  - DataPrivacy
+  - Indemnity
+required_clauses:
+  NDA:
+    - "Confidentiality definition"
+    - "Permitted disclosures"
+    - "Term"
+    - "Return/Destruction"
+    - "Governing law"
